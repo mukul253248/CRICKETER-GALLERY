@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India 2024 WC Champions Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #06090f;
+            color: white;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            color: #ffcc00;
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+        }
+        .player-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background: linear-gradient(180deg, #1a2a4e 0%, #0a1128 100%);
+            border: 2px solid #ffcc00;
+            border-radius: 20px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 204, 0, 0.3);
+        }
+
+        .player-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            background: #111;
+            border-bottom: 2px solid #ffcc00;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .role-tag {
+            background: #ffcc00;
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .player-name {
+            font-size: 1.6rem;
+            margin: 5px 0;
+        }
+
+        .stats {
+            color: #00d4ff;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .achievements {
+            font-size: 0.85rem;
+            line-height: 1.4;
+            color: #ccc;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>WORLD CHAMPIONS 2024</h1>
+        <p>A tribute to the unbeaten legends of Indian Cricket</p>
+    </div>
+
+    <div class="player-grid">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg" alt="Rohit Sharma" class="player-img">
+            <div class="card-content">
+                <span class="role-tag">CAPTAIN / OPENER</span>
+                <h2 class="player-name">Rohit Sharma</h2>
+                <p class="stats">257 Runs | 156.70 Strike Rate</p>
+                <p class="achievements">The first Indian to win two T20 WCs. Led the team with fearless aggression.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg" alt="Virat Kohli" class="player-img">
+            <div class="card-content">
+                <span class="role-tag">OPENER</span>
+                <h2 class="player-name">Virat Kohli</h2>
+                <p class="stats">76(59) in the Final | Final MVP</p>
+                <p class="achievements">Anchored the final to secure the title. The ultimate big-match player.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg/250px-Jasprit_Bumrah_in_PMO_New_Delhi.jpg" alt="Jasprit Bumrah" class="player-img">
+            <div class="card-content">
+                <span class="role-tag">LEAD PACER</span>
+                <h2 class="player-name">Jasprit Bumrah</h2>
+                <p class="stats">15 Wickets | 4.17 Economy</p>
+                <p class="achievements">Player of the Tournament. Consistently choked oppositions in the death overs.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Hardik_Pandya_in_PMO_New_Delhi.jpg" alt="Hardik Pandya" class="player-img">
+            <div class="card-content">
+                <span class="role-tag">ALL-ROUNDER</span>
+                <h2 class="player-name">Hardik Pandya</h2>
+                <p class="stats">144 Runs | 11 Wickets</p>
+                <p class="achievements">Defended 16 runs in the final over. The backbone of India's balance.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Suryakumar_Yadav_in_PMO_New_Delhi.jpg/250px-Suryakumar_Yadav_in_PMO_New_Delhi.jpg" alt="Suryakumar Yadav" class="player-img">
+            <div class="card-content">
+                <span class="role-tag">BATTER</span>
+                <h2 class="player-name">Suryakumar Yadav</h2>
+                <p class="stats">199 Runs | Iconic Final Catch</p>
+                <p class="achievements">Took the match-winning catch to dismiss David Miller in the final over.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
